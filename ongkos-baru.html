@@ -377,10 +377,10 @@
                     <button id="play">Jeda animasi</button>
                     <button id="theme">Tema gelap</button>
                 </div>
-                <h1>Tarif Transjakarta dan Mikrotrans naik</h1>
+                <h1>Tarif Transjabodetabek dan Mikrotrans naik</h1>
                 <p class="info">Mulai Sabtu, 2 Januari 2027.</p>
                 <div class="scene" id="scene">
-                    <svg preserveAspectRatio="xMidYMax meet" viewBox="0 0 360 200" role="img" aria-label="Bus Transjakarta dan Mikrotrans melaju di jalan Jakarta">
+                    <svg preserveAspectRatio="xMidYMax meet" viewBox="0 0 360 200" role="img" aria-label="Bus Transjabodetabek dan Mikrotrans melaju di jalan Jakarta">
                         <defs>
                             <radialGradient id="perak" cx=".35" cy=".3" r=".8">
                                 <stop offset="0" stop-color="#fff"/>
@@ -415,7 +415,7 @@
                                 <rect x="118" y="91" width="30" height="24" rx="3"/>
                                 <path d="M156 91h24q6 0 6 8v22h-30z"/>
                             </g>
-                            <text x="14" y="135" fill="#fff" font-size="13" font-weight="800">transjakarta</text>
+                            <text x="14" y="135" fill="#fff" font-size="13" font-weight="800">Transjabodetabek</text>
                             <g transform="translate(40 146)">
                                 <g class="wheel">
                                     <use href="#velg"/>
@@ -458,13 +458,13 @@
                 </p>
                 <div id="chart">
                 </div>
-                <p class="info"><strong>Pindah armada (3 jam):</strong> Mikrotrans ke Transjakarta tambah Rp3.000. Transjakarta ke Mikrotrans tanpa tambahan.</p>
+                <p class="info"><strong>Pindah armada (3 jam):</strong> Mikrotrans ke Transjabodetabek tambah Rp3.000. Transjabodetabek ke Mikrotrans tanpa tambahan.</p>
                 <footer>Sumber: detikcom. </footer>
             </div>
         </main>
         <script>
             const $=s=>document.querySelector(s),rp=v=>'Rp'+Math.round(v).toLocaleString('id-ID');
-            const data=[['Hanya Mikrotrans',0,2000],['Hanya Transjakarta',3500,5000],['Mikrotrans + Transjakarta',3500,5000]];
+            const data=[['Hanya Mikrotrans',0,2000],['Hanya Transjabodetabek',3500,5000],['Mikrotrans + Transjabodetabek',3500,5000]];
             $('#chart').innerHTML=data.map(d=>`<div class="row"><strong>${d[0]}</strong><div class="line"><span>Lama</span><div class="track"><div class="fill"></div></div><b></b></div><div class="line after"><span>Baru</span><div class="track"><div class="fill"></div></div><b></b></div></div>`).join('');
             function draw(n){
              const lines=document.querySelectorAll('.line');
