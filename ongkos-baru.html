@@ -4,7 +4,7 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
         <title>Tarif baru Transjakarta dan Mikrotrans 2027</title>
-        <meta name="claude:search" content="Infografik animasi perubahan tarif Transjakarta dan Mikrotrans Januari 2027. Berisi ilustrasi vektor bus dan angkot yang bergerak, grafik batang tarif lama dan baru, serta pilihan tema terang atau gelap.">
+        <meta name="claude:search" content="Infografik animasi perubahan tarif Transjabodetabek dan Mikrotrans Januari 2027. Berisi ilustrasi vektor bus dan angkot yang bergerak, grafik batang tarif lama dan baru, serta pilihan tema terang atau gelap.">
         <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
         <style>
             :root {
@@ -415,7 +415,7 @@
                                 <rect x="118" y="91" width="30" height="24" rx="3"/>
                                 <path d="M156 91h24q6 0 6 8v22h-30z"/>
                             </g>
-                            <text x="14" y="135" fill="#fff" font-size="13" font-weight="800">Transjabodetabek</text>
+                            <text x="14" y="135" fill="#fff" font-size="13" font-weight="800">transjabodetabek</text>
                             <g transform="translate(40 146)">
                                 <g class="wheel">
                                     <use href="#velg"/>
@@ -458,17 +458,17 @@
                 </p>
                 <div id="chart">
                 </div>
-                <p class="info"><strong>Pindah armada (3 jam):</strong> Mikrotrans ke Transjabodetabek tambah Rp3.000. Transjabodetabek ke Mikrotrans tanpa tambahan.</p>
-                <footer>Sumber: detikcom. </footer>
+                <p class="info"><strong>Berlaku 3 jam.</strong> Naik dan turun Transjabodetabek di halte BRT cukup Rp5.000.</p>
+                <footer>Sumber: detikcom (<a style="color:inherit" target="_blank" rel="noopener" href="https://news.detik.com/berita/d-8818641/daftar-tarif-transjakarta-hingga-transjabodetabek-mulai-2-januari-2027">daftar tarif</a>, <a style="color:inherit" target="_blank" rel="noopener" href="https://news.detik.com/berita/d-8821993/pemprov-dki-tarif-transj-rute-ciputat-csw-hingga-lebak-bulus-ui-rp-5-000">revisi rute S21, S22, D21</a>). Ketentuan halte BRT: Teritorial.com. 1 Januari 2027 tarif khusus Rp1. Bukan publikasi resmi.</footer>
             </div>
         </main>
         <script>
             const $=s=>document.querySelector(s),rp=v=>'Rp'+Math.round(v).toLocaleString('id-ID');
-            const data=[['Hanya Mikrotrans',0,2000],['Hanya Transjabodetabek',3500,5000],['Mikrotrans + Transjabodetabek',3500,5000]];
+            const data=[['Hanya Mikrotrans',0,2000],['Transjabodetabek (maksimal)',3500,10000],['Rute S21, S22, D21',3500,5000]];
             $('#chart').innerHTML=data.map(d=>`<div class="row"><strong>${d[0]}</strong><div class="line"><span>Lama</span><div class="track"><div class="fill"></div></div><b></b></div><div class="line after"><span>Baru</span><div class="track"><div class="fill"></div></div><b></b></div></div>`).join('');
             function draw(n){
              const lines=document.querySelectorAll('.line');
-             data.flatMap(d=>[d[1],d[2]]).forEach((v,i)=>{lines[i].querySelector('.fill').style.width=(v/5000*100)+'%';lines[i].querySelector('b').textContent=rp(v*n)});
+             data.flatMap(d=>[d[1],d[2]]).forEach((v,i)=>{lines[i].querySelector('.fill').style.width=(v/10000*100)+'%';lines[i].querySelector('b').textContent=rp(v*n)});
              $('#note').textContent=n===1?'Satu rangkaian perjalanan, maksimal 3 jam.':'Simulasi 40 perjalanan: pulang-pergi selama 20 hari kerja.';
              document.querySelectorAll('[data-n]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.n===n));
             }
